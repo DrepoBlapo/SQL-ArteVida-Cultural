@@ -1,0 +1,16 @@
+# SQL-ArteVida-Cultural
+
+_ES_:
+Diseño e implementación en MySQL de una base de datos relacional para gestionar eventos culturales, ventas de entradas, asistencia y valoraciones. Estudio de ingresos, costes y márgenes de cada evento.
+
+_EN_:
+Design and implementation in MySQL of a relational database to manage cultural events, ticket sales, attendance and ratings. Study of revenue, costs and margins for each event.
+
+## Descipción de archivos
+
+| Archivo | Descripción |
+|---|---|
+| dataset/ | 13 .csv de datos |
+| diagramas/ | Creación de diagramas |
+| ArteVida_Cultural.sql | Archivo de código .sql |
+| Memoria_SQL_ArteVidaCultural.pdf | Informe de creación de la BD |
