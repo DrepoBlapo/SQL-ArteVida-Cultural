@@ -14,5 +14,5 @@ Design and implementation in MySQL of a relational database to manage cultural e
 |---|---|
 | dataset/ | 13 archivos de datos (.csv) |
 | diagramas/ | Archivos de creación de diagramas |
-| ArteVida_Cultural.sql | Archivo de código .sql |
+| ArteVida_Cultural.sql | Archivo de código SQL |
 | Memoria_SQL_ArteVidaCultural.pdf | Informe de creación de la BD |
