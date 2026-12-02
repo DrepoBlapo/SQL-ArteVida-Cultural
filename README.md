@@ -15,9 +15,5 @@ Design and implementation in MySQL of a relational database to manage cultural e
 | dataset/ | 13 archivos de datos (.csv) |
 | diagramas/ | Archivos de creación de diagramas |
 | ArteVida_Cultural.sql | Archivo de código SQL |
-| Memoria_SQL_ArteVidaCultural.pdf | Informe de creación de la BD |
+| Memoria_SQL_ArteVidaCultural.pdf | <a href="./Memoria_SQL_ArteVidaCultural.pdf">Informe de creación de la BD</a> |
 
-
-<p align="center">
-  <a href="./Memoria_SQL_ArteVidaCultural.pdf">Ver la memoria del proyecto BD: ArteVida Cultural (PDF)</a>
-</p>
