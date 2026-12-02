@@ -1,0 +1,4 @@
+﻿codUbicacion;nombre;direccion;ciudad_pueblo;aforoMax;precioAlquiler;caracteristicas
+1;Teatro Central;Calle Mayor 123;Madrid;500;2000.00;"""Sonido envolvente, iluminación LED"""
+2;Auditorio Nacional;Avenida Cultura 45;Barcelona;1000;5000.00;"""Espacio abierto,  pantallas gigantes"""
+3;Sala de Conferencias;Calle Ciencia 33;Valencia;250;1500.00;"""Proyector HD, sillas ergonómicas """
