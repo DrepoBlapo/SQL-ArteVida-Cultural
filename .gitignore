@@ -1,2 +1,6 @@
 
 /Memoria_BBDD_ArteVidaCultural.docx
+# Solo publicar el banner final
+/banner/*
+!/banner/
+!/banner/banner_github.png

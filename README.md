@@ -1,4 +1,6 @@
-# SQL-ArteVida-Cultural
+![Banner](banner/banner_github.png)
+
+## Proyecto
 
 _ES_:
 Diseño e implementación en MySQL de una base de datos relacional para gestionar eventos culturales, ventas de entradas, asistencia y valoraciones. Estudio de ingresos, costes y márgenes de cada evento.
